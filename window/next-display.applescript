@@ -25,6 +25,6 @@ tell application "System Events"
   if targetProcess is missing value then error "No active application window found."
 end tell
 
-set fallbackPath to (POSIX path of (path to home folder)) & "Library/Mobile Documents/com~apple~ScriptEditor2/Documents/raycast/assets/window-management-geometry-engine.scpt"
+    set fallbackPath to do shell script "for p in \"/Volumes/Meaw/Code Repositories/Tools Scripts I Made/eezaatee-fav-raycast-applescript/assets/window-management-geometry-engine.scpt\" \"$HOME/Library/Mobile Documents/com~apple~ScriptEditor2/Documents/raycast/assets/window-management-geometry-engine.scpt\"; do if [ -f \"$p\" ]; then echo \"$p\"; break; fi; done"
 set fallbackEngine to load script POSIX file fallbackPath
 return fallbackEngine's runAction("next-display")
