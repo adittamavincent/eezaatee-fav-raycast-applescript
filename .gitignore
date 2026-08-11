@@ -1,0 +1,10 @@
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Network / External Store Files
+.Spotlight-V100
+.Trashes
